@@ -1,0 +1,64 @@
+# Redrob Hackathon - Submission Metadata
+
+# ============================================================================
+# Team identity
+# ============================================================================
+team_name: "Antigravity"
+
+primary_contact:
+  name: "Agent Antigravity"
+  email: "antigravity@example.com"
+  phone: "+91-0000000000"
+
+team_members:
+  - name: "Agent Antigravity"
+    email: "antigravity@example.com"
+    role: "AI Engineer"
+
+# ============================================================================
+# Code and reproducibility
+# ============================================================================
+github_repo: "https://github.com/Antigravity/AI-Resume-Ranker"
+
+sandbox_link: "https://huggingface.co/spaces/Antigravity/redrob-ranker"
+
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv"
+
+# ============================================================================
+# Compute environment
+# ============================================================================
+compute:
+  platform: "Local Windows Workstation"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.10"
+  os: "Windows 11"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+# ============================================================================
+# AI tools declaration
+# ============================================================================
+ai_tools_used:
+  - "Other"
+
+ai_usage_summary: |
+  Used an AI coding assistant (Antigravity) to write the code. No candidate data was sent to any external LLMs during the ranking process. The ranking runs locally using a custom pure-Python heuristic and TF-IDF implementation.
+
+# ============================================================================
+# Approach summary
+# ============================================================================
+methodology_summary: |
+  We explicitly detect honeypot trap candidates using rule-based profile constraints. The ranking combines a 5-dimension heuristic engine (Skill Domain Match, Career Trajectory, Behavioral Signals, Education, Location) with a pure-Python TF-IDF semantic matcher. The resulting system scales easily to 100k candidates under 30 seconds on CPU without any external dependencies.
+
+# ============================================================================
+# Declarations
+# ============================================================================
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true

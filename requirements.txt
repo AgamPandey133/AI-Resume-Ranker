@@ -1,0 +1,4 @@
+# AI Resume Ranker Dependencies
+# This project uses ONLY Python Standard Library modules (json, csv, re, math, argparse, datetime).
+# No external dependencies (like pandas, scikit-learn, sentence-transformers, or torch) are required.
+# This ensures ultra-fast, offline execution well within the 5-minute hackathon constraint.

@@ -1,0 +1,15 @@
+# Datasets and outputs
+*.csv
+*.jsonl
+*.json
+
+# Presentations and scratch files
+*.html
+*.pdf
+output.txt
+scratch/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
